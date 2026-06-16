@@ -1,0 +1,12 @@
+page-map {
+  #map {
+    width: 100%;
+    height: 100%;
+  }
+
+  // El plugin cordova-plugin-googlemaps necesita que el contenido sea
+  // transparente para que el mapa nativo se vea por detrás del webview.
+  .scroll-content {
+    background-color: transparent;
+  }
+}

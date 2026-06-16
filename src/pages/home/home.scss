@@ -1,0 +1,21 @@
+page-home {
+  .token code {
+    word-break: break-all;
+    font-size: 1.1rem;
+    background: #f4f4f4;
+    padding: 4px 6px;
+    border-radius: 4px;
+  }
+
+  ion-card-header ion-icon {
+    margin-right: 6px;
+    vertical-align: middle;
+  }
+}
+
+// Estilo del Toast de notificaciones entrantes
+.toast-notificacion {
+  .toast-message {
+    font-weight: 600;
+  }
+}

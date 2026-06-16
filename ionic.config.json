@@ -1,0 +1,7 @@
+{
+  "name": "FotoMapa",
+  "integrations": {
+    "cordova": {}
+  },
+  "type": "ionic-angular"
+}

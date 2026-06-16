@@ -1,0 +1,47 @@
+<ion-header>
+  <ion-navbar color="primary">
+    <ion-title>Cámara</ion-title>
+  </ion-navbar>
+</ion-header>
+
+<ion-content padding>
+
+  <button ion-button block icon-left color="primary" (click)="tomarFoto()">
+    <ion-icon name="camera"></ion-icon>
+    Tomar fotografía
+  </button>
+
+  <ion-card *ngIf="ultimaFoto">
+    <img [src]="ultimaFoto" alt="Última foto tomada">
+    <ion-card-content>
+      <button ion-button block icon-left color="secondary" (click)="compartirImagen()">
+        <ion-icon name="share-alt"></ion-icon>
+        Compartir esta imagen
+      </button>
+    </ion-card-content>
+  </ion-card>
+
+  <h3 *ngIf="(photos$ | async)?.length">Galería (store de Redux)</h3>
+
+  <ion-grid>
+    <ion-row>
+      <ion-col col-6 *ngFor="let photo of (photos$ | async)">
+        <ion-card>
+          <img [src]="photo.data" [alt]="photo.caption">
+          <ion-card-content>
+            <p>{{ photo.caption }}</p>
+            <button ion-button small icon-left color="secondary" (click)="compartirImagen(photo)">
+              <ion-icon name="share-alt"></ion-icon>
+              Compartir
+            </button>
+            <button ion-button small icon-left color="danger" (click)="eliminarFoto(photo)">
+              <ion-icon name="trash"></ion-icon>
+              Borrar
+            </button>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+</ion-content>

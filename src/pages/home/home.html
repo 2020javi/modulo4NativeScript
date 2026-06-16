@@ -1,0 +1,56 @@
+<ion-header>
+  <ion-navbar color="primary">
+    <button ion-button menuToggle>
+      <ion-icon name="menu"></ion-icon>
+    </button>
+    <ion-title>FotoMapa</ion-title>
+  </ion-navbar>
+</ion-header>
+
+<ion-content padding>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-icon name="notifications"></ion-icon>
+      Firebase Cloud Messaging
+    </ion-card-header>
+    <ion-card-content>
+      <p>Token del dispositivo (pegalo en la consola de Firebase para enviarle una notificación):</p>
+      <p class="token" ion-text color="dark"><code>{{ fcmToken }}</code></p>
+      <button ion-button block icon-left color="secondary" (click)="simularNotificacion()">
+        <ion-icon name="notifications-outline"></ion-icon>
+        Simular notificación (Toast)
+      </button>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-icon name="share-alt"></ion-icon>
+      Compartir contenido
+    </ion-card-header>
+    <ion-card-content>
+      <p>Compartir contenido de tipo <strong>texto</strong> con el plugin social-share:</p>
+      <button ion-button block icon-left (click)="compartirTexto()">
+        <ion-icon name="text"></ion-icon>
+        Compartir texto
+      </button>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-row>
+    <ion-col>
+      <button ion-button block icon-left color="primary" (click)="irACamara()">
+        <ion-icon name="camera"></ion-icon>
+        Cámara
+      </button>
+    </ion-col>
+    <ion-col>
+      <button ion-button block icon-left color="primary" (click)="irAMapa()">
+        <ion-icon name="map"></ion-icon>
+        Mapa
+      </button>
+    </ion-col>
+  </ion-row>
+
+</ion-content>

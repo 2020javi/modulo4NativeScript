@@ -1,0 +1,24 @@
+# Dependencias
+/node_modules/
+
+# Builds de Ionic / Cordova
+/www/
+/platforms/
+/plugins/
+/dist/
+/.sourcemaps/
+/.idea/
+/.tmp/
+/.versions/
+
+# Salida de los tests
+/test-results/
+/coverage/
+
+# Logs
+npm-debug.log*
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db

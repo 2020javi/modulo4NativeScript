@@ -1,0 +1,11 @@
+page-camera {
+  img {
+    width: 100%;
+    display: block;
+  }
+
+  h3 {
+    margin-top: 20px;
+    color: map-get($colors, dark);
+  }
+}
