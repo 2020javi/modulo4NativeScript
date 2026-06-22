@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git -c user.email=jareth8ls1920@gmail.com -c user.name=\"Proyecto Modulo 4\" commit -q -m \"Proyecto Modulo 4 FotoMapa: camara, social-share, Google Maps, Firebase, Redux y tests\")"
+    ]
+  }
+}
